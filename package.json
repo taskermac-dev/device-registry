@@ -1,0 +1,11 @@
+{
+  "name": "demo-node-jest-glob",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "jest ./src/**/*.test.js --coverage"
+  },
+  "devDependencies": {
+    "jest": "29.7.0"
+  }
+}
