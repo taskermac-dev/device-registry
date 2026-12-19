@@ -1,4 +1,4 @@
-# demo-node-jest-glob
+# device-registry
 
 A Jest app with 24 test suites whose `test` script uses an **unquoted glob**:
 
